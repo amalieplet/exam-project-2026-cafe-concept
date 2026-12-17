@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infinite Loop -  Carousel</title>
+</head>
+
+<style>
+
+/* Synligt område */
+.carousel {
+    width: 100%;
+    overflow: hidden;
+}
+
+/* Rækken, der bevæger sig */
+.carousel-track {
+    display: flex;
+    width: max-content;
+    animation: scroll 60s linear infinite;
+}
+
+/* retning */
+.retning-venstre{ 
+animation-direction: normal
+}
+
+.retning-højre{ 
+animation-direction: reverse;
+}
+
+/* Grupper af cards */
+.carousel-group {
+    display: flex;
+    flex-shrink: 0;
+    gap: 15px;
+    padding-right: 15px;
+}
+
+/* Design af cards */
+.card {
+    width: 300px;
+    height: 300px;
+    flex-shrink: 0;
+    box-sizing: border-box;
+    background-color: #DCE8B8;
+    border-radius: 24px;
+    padding: 24px;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+/* Infinite loop animation */
+@keyframes scroll {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+/* Pause ved hover */
+.carousel:hover .carousel-track,
+.carousel:focus-within .carousel-track {
+    animation-play-state: paused;
+}
+
+/* Tilgængelighed */
+@media (prefers-reduced-motion: reduce) {
+    .carousel-track {
+        animation: none;
+    }
+
+    .carousel {
+        overflow-x: auto;
+    }
+}
+
+</style>
+
+
+<body>
+
+    <section class="carousel">
+    <div class="carousel-track">
+
+        <!-- Originale cards -->
+        <div class="carousel-group">
+            <div class="card">SILENT RAVE RUN</div>
+            <div class="card">DIP & SIP</div>
+            <div class="card">PEDAL & POUR</div>
+            <div class="card">SERVE & SIP</div>
+        </div>
+
+        <!-- Duplikerede cards -->
+        <div class="carousel-group" aria-hidden="true">
+            <div class="card">SILENT RAVE RUN</div>
+            <div class="card">DIP & SIP</div>
+            <div class="card">PEDAL & POUR</div>
+            <div class="card">SERVE & SIP</div>
+        </div>
+
+    </div>
+</section>
+
+
+</body>
+
+</html>

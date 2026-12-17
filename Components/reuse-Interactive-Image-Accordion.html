@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Reuse - Interactive Image Accordion </title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Anton&family=Londrina+Outline&family=Londrina+Solid:wght@100;300;400;900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<style>
+    p {
+        font-family: "Londrina Solid";
+        font-size: 24px;
+    }
+
+    .bg-retro-brown {
+        background-color: #A2664E;
+    }
+
+    .bg-retro-yellow {
+        background-color: #FEF484;
+    }
+
+    .background-pink {
+        background-color: #FDC1EC;
+    }
+
+    .background-olivegreen {
+        background-color: #8FAD65;
+    }
+
+    .bg-light-blue {
+        background-color: #AED9F2;
+    }
+
+
+    .gallery {
+        display: flex;
+    }
+
+    .gallery-item {
+        overflow: hidden;
+        width: 540px;
+        height: 550px;
+        position: relative;
+        border-radius: 16px;
+        filter: grayscale(1);
+        border: 4px solid #fff;
+        transition: all 0.3s ease;
+    }
+
+    .gallery-item:hover {
+        flex-shrink: 0;
+        filter: grayscale(0);
+    }
+
+    .gallery-item-badge {
+        position: absolute;
+        width: 480px;
+        bottom: 42px;
+        left: 30px;
+        right: 30px;
+        border-radius: 24px;
+    }
+
+    .gallery-item-badge p {
+        margin: 0;
+        padding: 20px;
+    }
+
+    .img {
+        width: 100%;
+        object-fit: cover;
+        object-position: center center;
+    }
+</style>
+
+<body>
+
+    <div class="gallery">
+
+
+        <div class="gallery-item">
+            <img src="../Billeder/Råvare billede af kaffe grums.jpg" alt="et billede af kaffegrums">
+
+            <div class="gallery-item-badge bg-retro-brown">
+                <p>Kaffe grums bliver til duft, skrub, maling eller kompost</p>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="../Billeder/Råvare billede af blodappelsin.jpg" alt="et billede af blodappelsin">
+
+            <div class="gallery-item-badge bg-retro-yellow">
+                <p> Frugter bliver til Gel, juice, snacks, sylte eller krea ting</p>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="../Billeder/Råvare billede af brombær.jpg" alt="et billede af brombær">
+
+            <div class="gallery-item-badge background-pink">
+                <p>Bær og urter bliver til, Gel snacks, oli, syltetøj eller kompost</p>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="../Billeder/Råvare billede af oliven.jpg" alt="et billede af oliven">
+
+            <div class="gallery-item-badge background-olivegreen">
+                <p>Oliven bliver til, Gel shots, olier eller kompost</p>
+            </div>
+
+        </div>
+
+        <div class="gallery-item">
+            <img src="../Billeder/Råvare Billede af nødder.jpg" alt="et billede af nødder">
+
+            <div class="gallery-item-badge bg-light-blue">
+                <p>Nørdder bliver til, Gel spread, snacks eller kompost</p>
+            </div>
+        </div>
+
+    </div>
+
+
+</body>
+
+
+</html>

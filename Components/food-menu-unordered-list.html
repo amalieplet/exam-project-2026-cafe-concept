@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Menu</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+
+    <style>
+        ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .align-right {
+            text-align: right;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        .display-block {
+            display: block;
+        }
+
+        .bg-neongreen {
+            background-color: #64F74E;
+        }
+
+        .bg-dark-orange {
+            background-color: #EC6929;
+        }
+
+        .background-olivegreen {
+            background-color: #ADC27F;
+        }
+
+        .background-beige {
+            background-color: #EBDAC6;
+        }
+
+
+
+        .foodmenu-card {
+            border-radius: 40px;
+            padding-bottom: 100px;
+        }
+
+        .foodmenu-card-active .foodmenu-list {
+            display: block;
+        }
+
+        .foodmenu-card-active .icon {
+            transform: rotate(45deg);
+        }
+
+        .foodmenu-top {
+            font-family: "Poppins", sans-serif;
+            font-weight: 300;
+            font-size: 12px;
+            columns: 2;
+            padding-top: 25px;
+            padding-bottom: 25px;
+            padding-left: 25px;
+            padding-right: 25px;
+        }
+
+        .column-1 {
+            padding-right: 20px;
+        }
+
+        .icon {
+            padding: 0 10px 6px 0px;
+            transition: all 0.2s ease;
+        }
+
+        .foodmenu-list {
+            display: none;
+        }
+
+        .foodmenu-items {
+            font-family: "Anton", sans-serif;
+            font-weight: bold;
+            font-size: 44px;
+            font-style: normal;
+            text-transform: uppercase;
+            columns: 2;
+            border-top: 2px solid #000000;
+            padding-top: 10px;
+            padding-bottom: 10px;
+            padding-left: 25px;
+            padding-right: 25px;
+
+        }
+
+        .foodmenu-items span {
+            display: block;
+        }
+
+        .foodmenu-items:last-child {
+            border-bottom: 2px solid #000000;
+        }
+
+
+
+        /* styling for mobile */
+        @media screen and (max-width: 530px) {
+            .foodmenu-top {
+                columns: 1;
+            }
+
+            .foodmenu-items {
+                font-size: 22px;
+            }
+
+            .icon {
+                max-width: 70px;
+            }
+
+            .svg-headline {
+                max-width: 60%;
+            }
+        }
+
+        /* styling for tablet */
+        @media screen and (max-width: 730px) and (min-width: 531px) {
+            .foodmenu-top {
+                columns: 1;
+            }
+
+            .foodmenu-items {
+                font-size: 28px;
+            }
+
+            .icon {
+                max-width: 80px;
+            }
+
+            .svg-headline {
+                max-width: 60%;
+            }
+        }
+
+        @media screen and (max-width: 930px) and (min-width: 731px) {
+            .foodmenu-top {
+                columns: 2;
+            }
+
+            .foodmenu-items {
+                font-size: 38px;
+            }
+
+            .icon {
+                max-width: 80px;
+            }
+
+            .svg-headline {
+                max-width: 60%;
+            }
+        }
+    </style>
+
+
+
+</head>
+
+<body>
+
+    <!-- Kaffe menu -->
+    <div class="foodmenu-card bg-neongreen">
+
+        <div class="foodmenu-top">
+            <div class="column-1">
+                <img class="icon" src="../Billeder/pil ikon.svg" alt="ikon af en pil">
+
+                <img class="svg-headline" src="../Billeder/Kaffe overskrift - svg.svg" alt="kaffe overskrift svg fil">
+            </div>
+
+            <div class="column-2">
+                <p>Kaffe er naturens egen energidrik,
+                    Hvor mange energidrikke indeholder sødestoffer, farvestoffer, E-numre og andre tilsætningsstoffer,
+                    består vores espresso og kaffe 100% naturlig, de har Ingen tilsat sukker, Ingen unødvendige
+                    tilsætninger</p>
+            </div>
+        </div>
+
+        <ul class="foodmenu-list">
+            <li class="foodmenu-items">
+                <span>Single espresso</span>
+                <span class="align-right">10 kr.</span>
+            </li>
+
+            <li class="foodmenu-items">
+                <span>Dobbelt espresso</span>
+                <span class="align-right">10 kr.</span>
+            </li>
+
+            <li class="foodmenu-items">
+                <span>Americano</span>
+                <span class="align-right">29 kr.</span>
+
+            <li class="foodmenu-items">
+                <span>Cappuccino</span>
+                <span class="align-right">36 kr.</span>
+            </li>
+
+            <li class="foodmenu-items">
+                <span>Flat white</span>
+                <span class="align-right">36 kr.</span>
+            </li>
+
+            <li class="foodmenu-items">
+                <span>Cortado</span>
+                <span class="align-right">36 kr.</span>
+            </li>
+
+            <li class="foodmenu-items">
+                <span>Latte</span>
+                <span class="align-right">38 kr.</span>
+            </li>
+
+        </ul>
+    </div>
+
+
+
+    <!-- Te menu -->
+    <div class="foodmenu-card bg-dark-orange">
+
+        <div class="foodmenu-top">
+            <div class="column-1">
+                <img class="icon" src="../Billeder/pil ikon.svg" alt="ikon af en pil">
+
+                <img class="svg-headline" src="../Billeder/Herbs Overskrift - svg.svg" alt="Herbs overskrift svg fil">
+            </div>
+
+            <div class="column-2">
+                <p>Good vibes, Natural herbs,
+                    Vores te og tisaner er fyldt med smag fra urter, blomster og frugter. De er Inspireret af Italien og
+                    indeholder naturens egne ingredienser. Nyd en varm kop eller en iskold infusion</p>
+            </div>
+        </div>
+
+        <ul class="foodmenu-list">
+            <li class="foodmenu-items">
+                <span>Grøn te, citron, rosmarin</span>
+                <span class="align-right">10 kr.</span>
+            </li>
+
+            <li class="foodmenu-items">
+                <span>SORT TE, blodappelsin, bergamot</span>
+                <span class="align-right">10 kr.</span>
+            </li>
+
+            <li class="foodmenu-items">
+                <span>Mynte, lime, citronmelisse</span>
+                <span class="align-right">10 kr.</span>
+
+            <li class="foodmenu-items">
+                <span>Ingefær, bergamot, chili</span>
+                <span class="align-right">10 kr.</span>
+            </li>
+
+            <li class="foodmenu-items">
+                <span>Salvie, rosmarin, citron</span>
+                <span class="align-right">10 kr.</span>
+            </li>
+
+
+        </ul>
+    </div>
+
+
+    <!-- Shots menu -->
+    <div class="foodmenu-card background-olivegreen">
+
+        <div class="foodmenu-top">
+            <div class="column-1">
+                <img class="icon" src="../Billeder/pil ikon.svg" alt="ikon af en pil">
+
+                <img class="svg-headline" src="../Billeder/Shots overskrift - svg.svg" alt="shots overskrift svg fil">
+            </div>
+
+            <div class="column-2">
+                <p>PURE SHOTS, PURE POWER.
+                    Vores shots kombinerer friske frugter, ingefær og naturlige råvarer i små, intense smagsoplevelser.
+                    Ingen tilsat sukker eller unødvendige tilsætningsstoffer. Bare et friskt, naturligt kick til et liv
+                    i bevægelse.</p>
+            </div>
+        </div>
+
+        <ul class="foodmenu-list">
+            <li class="foodmenu-items">
+                <span>Rødbede</span>
+                <span class="align-right">10 kr.</span>
+            </li>
+
+            <li class="foodmenu-items">
+                <span>Matcha</span>
+                <span class="align-right">10 kr.</span>
+            </li>
+
+            <li class="foodmenu-items">
+                <span>Citron og havsalt</span>
+                <span class="align-right">10 kr.</span>
+
+            <li class="foodmenu-items">
+                <span>Blodappelsin</span>
+                <span class="align-right">10 kr.</span>
+            </li>
+
+            <li class="foodmenu-items">
+                <span>Ingefær</span>
+                <span class="align-right">10 kr.</span>
+            </li>
+
+    </div>
+
+
+
+    <!-- Drinks menu -->
+    <div class="foodmenu-card background-beige">
+
+        <div class="foodmenu-top">
+            <div class="column-1">
+                <img class="icon" src="../Billeder/pil ikon.svg" alt="ikon af en pil">
+
+                <img class="svg-headline" src="../Billeder/Drinks overskrift - svg.svg" alt="drinks overskrift svg fil">
+            </div>
+
+            <div class="column-2">
+                <p>STAY FRESH. STAY HYDRATED. Vores vanddrinks kombinerer vand med friske citrusfrugter, bær og urter inspireret af Italien. Ingen tilsat sukker, kunstige farvestoffer eller sødestoffer. Bare naturlig friskhed, masser af smag og væske</p>
+            </div>
+        </div>
+
+
+        <ul class="foodmenu-list">
+            <li class="foodmenu-items">
+                <span>Mineralvand, citron og havsalt</span>
+                <span class="align-right">12 kr.</span>
+            </li>
+
+            <li class="foodmenu-items">
+                <span>SORT TE, blodappelsin, bergamot</span>
+                <span class="align-right">12 kr.</span>
+            </li>
+
+            <li class="foodmenu-items">
+                <span>Blodappelsin, vand og havsalt</span>
+                <span class="align-right">12 kr.</span>
+
+            <li class="foodmenu-items">
+                <span>Kokosvand, lime og havsalt</span>
+                <span class="align-right">12 kr.</span>
+            </li>
+
+            <li class="foodmenu-items">
+                <span>vand, agurk, rosmarin og havsalt</span>
+                <span class="align-right">12 kr.</span>
+            </li>
+
+
+        </ul>
+
+
+    </div>
+
+
+
+    <!--menu funktionen-->
+
+    <script>
+        // når man klikker på et element, så toggler vi en class til og fra
+        var toggleElements = document.getElementsByClassName("foodmenu-top");
+
+        // loop over alle foodmenu-top elementer
+        for (let index = 0; index < toggleElements.length; index++) {
+            const element = toggleElements[index];
+
+            // tilføj click event til hvert element
+            element.addEventListener("click", function (event) {
+                const parent = element.parentElement;
+
+                // check om parent er den rigtige, hvis toggle active
+                if (parent.classList.contains("foodmenu-card")) {
+                    parent.classList.toggle("foodmenu-card-active")
+                }
+            })
+        }
+    </script>
+
+
+</body>
+
+</html>

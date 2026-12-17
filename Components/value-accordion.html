@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Value - Accordion</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Anton&family=Londrina+Outline&family=Londrina+Solid:wght@100;300;400;900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<style>
+    h4 {
+        margin: 0;
+    }
+    p {
+        margin: 0;
+    }
+
+    .bg-neongreen {
+        background-color: #64F74E;
+    }
+
+    .bg-retro-brown {
+        background-color: #A2664E;
+    }
+
+    .bg-retro-yellow {
+        background-color: #FEF484;
+    }
+
+    .bg-light-blue {
+        background-color: #AED9F2;
+    }
+
+    .bg-dark-orange {
+        background-color: #D96242;
+    }
+
+    .value-accordion {
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .value-accordion-item {
+        border-radius: 0px 40px 40px 0px;
+        padding: 15px 20px;
+        display: flex;
+        gap: 20px;
+        align-items: center;
+    }
+
+    .value-accordion-item:hover .value-accordion-item-text {
+        display: block;
+    }
+
+
+    .column-bottum {
+        border-radius: 0px 40px 40px 40px;
+    }
+
+    .value-accordion-item-title {
+        display: flex;
+        flex: 0 0 auto;
+        flex-wrap: nowrap;
+        font-family: "Londrina Solid";
+        font-size: 44px;
+        padding-right: 20px;
+    }
+
+    .value-accordion-item-text {
+        flex: 0 1 auto;
+        font-family: "Poppins", sans-serif;
+        font-weight: 300;
+        font-size: 1px;
+        line-height: 1;
+        padding-right: 25px;
+        display: none;
+    }
+</style>
+
+
+
+<body>
+
+    <ul class="value-accordion">
+        <!-- QUALITY FIRST - value -->
+        <li class="value-accordion-item bg-neongreen ">
+            <div class="value-accordion-item-title">
+                <h4> QUALITY FIRST </h4>
+            </div>
+
+            <div class="value-accordion-item-text">
+                <p>Kvalitetsråvarer fra Danmark og Italien med fokus på oprindelse og ansvarlig produktion.</p>
+            </div>
+        </li>
+
+
+        <!-- GROW LOCALLY - value -->
+        <li class="value-accordion-item bg-retro-brown">
+            <div class="value-accordion-item-title">
+                <h4> GROW LOCALLY </h4>
+            </div>
+
+            <div class="value-accordion-item-text">
+                <p>Lokale råvarer og egne frugter, bær og urter, hvor det er muligt.</p>
+            </div>
+        </li>
+
+
+        <!-- USE IT ALL - value -->
+        <li class="value-accordion-item bg-retro-yellow">
+            <div class="value-accordion-item-title">
+                <h4> USE IT ALL </h4>
+            </div>
+
+            <div class="value-accordion-item-text">
+                <p>Vi tænker hele råvaren ind, før den lander på menuen.</p>
+            </div>
+        </li>
+
+
+        <!-- SHARE MORE - value -->
+        <li class="value-accordion-item bg-light-blue">
+            <div class="value-accordion-item-title">
+                <h4> SHARE MORE </h4>
+            </div>
+
+            <div class="value-accordion-item-text">
+                <p>Spiselige overskudsvarer skal så vidt muligt komme andre til gode.</p>
+            </div>
+        </li>
+
+
+        <!-- GIVE IT NEW LIFE - value -->
+        <li class="value-accordion-item bg-dark-orange column-bottum ">
+            <div class="value-accordion-item-title">
+                <h4> GIVE IT NEW LIFE </h4>
+            </div>
+
+            <div class="value-accordion-item-text">
+                <p>Vi giver restprodukter nyt liv gennem kreative og funktionelle produkter.</p>
+            </div>
+        </li>
+    </ul>
+
+
+</body>
+
+</html>

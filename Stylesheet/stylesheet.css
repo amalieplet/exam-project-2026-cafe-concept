@@ -1,0 +1,1046 @@
+/* Global, generel styling ligger i body */
+/* Global, generel styling ligger i body */
+/* Global, generel styling ligger i body */
+
+
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+    background-color: #9DA66C;
+}
+
+/* font and text styling */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: "Londrina Solid", sans-serif;
+    line-height: 1;
+}
+
+h1,
+h2 {
+    font-size: 54px;
+    margin: 0 0 20px 0;
+}
+
+h3,
+h4 {
+    font-size: 38px;
+    margin: 0;
+}
+
+h5,
+h6 {
+    font-size: 22px;
+}
+
+p {
+    font-size: 12px;
+    margin: 0;
+}
+
+.text-right {
+    text-align: right;
+}
+
+.londrina-solid-light {
+    font-family: "Londrina Solid", sans-serif;
+    font-weight: 200;
+    font-style: normal;
+}
+
+/* farver */
+/* bruger forkortelser for at mindske teskt f.eks.: 
+bg = background
+txt = tekst
+*/
+.bg-white {
+    background-color: #fff;
+}
+
+.bg-retro-blue {
+    background-color: #3988C7;
+}
+
+.bg-light-blue {
+    background-color: #AED9F2;
+}
+
+.bg-retro-pink {
+    background-color: #F3B1E1;
+}
+
+.bg-retro-green {
+    background-color: #52A55A;
+}
+
+.bg-neongreen {
+    background-color: #64F74E;
+}
+
+.bg-light-green {
+    background-color: #ADC27F;
+}
+
+.bg-olive-green {
+    background-color: #9DA66C;
+}
+
+
+.bg-retro-yellow {
+    background-color: #FEF484;
+}
+
+.bg-retro-brown {
+    background-color: #A2664E;
+}
+
+.bg-retro-orange {
+    background-color: #F3AD7A;
+}
+
+.bg-dark-orange {
+    background-color: #D96242;
+}
+
+.bg-retro-beige {
+    background-color: #EBD9B5;
+}
+
+
+/* site containers */
+.section-contain {
+    width: 80%;
+    margin: 0 auto;
+}
+
+.section-full {
+    width: 100%;
+    margin: 0 auto;
+}
+
+.section-overlap {
+    border-radius: 32px;
+    padding: 40px 0 85px 0;
+    min-height: 120px;
+    margin: -60px 0 0 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-sizing: border-box;
+}
+
+.button {
+    /* Layout & struktur */
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+
+    /* Størrelse & tekst */
+    padding: 0.875rem 1.75rem;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1;
+    text-decoration: none;
+
+    /* Udseende */
+    background-color: #111111;
+    color: #ffffff;
+    border: 2px solid transparent;
+    border-radius: 18px;
+
+    /* Interaktion */
+    cursor: pointer;
+    user-select: none;
+    transition: transform 0.15s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Hover-effekt */
+.button:hover {
+    background-color: #2b2b2b;
+}
+
+
+
+/* navigation styling */
+/* navigation styling */
+/* navigation styling */
+
+.topnav {
+    background-color: #E46A36;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.topnav a {
+    color: black;
+    padding: 15px;
+    text-decoration: none;
+}
+
+.topnav a:hover {
+    background-color: #E46A36;
+    color: #000;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+/* burger-menu icon er skjult som standard */
+.topnav .icon {
+    display: none;
+}
+
+.logo {
+    position: absolute;
+    top: 0;
+    left: 0;
+    color: whitesmoke;
+    padding: 15px;
+    font-weight: bold;
+}
+
+/* navigation styling - end */
+/* navigation styling - end */
+/* navigation styling - end */
+
+
+/* ----------------------------------------------------------------------------- */
+/* // HOME PAGE // o_o //  HOME PAGE // o_o // HOME PAGE // o_o // HOME PAGE // */
+/* --------------------------------------------------------------------------- */
+
+
+/* --------------------------------------------------------------------------------------------- */
+/* // END  HOME PAGE // o_o // END HOME PAGE // o_o // END HOME PAGE // o_o // END HOME PAGE // */
+/* ------------------------------------------------------------------------------------------- */
+
+
+
+/* --------------------------------------------------------------------------------- */
+/* // ABOUT PAGE // o_o //  ABOUT PAGE // o_o // ABOUT PAGE // o_o // ABOUT PAGE // */
+/* ------------------------------------------------------------------------------- */
+
+/* START --> ABOUT SECTION <-- START */
+/* START --> ABOUT SECTION <-- START */
+/* START --> ABOUT SECTION <-- START */
+
+
+/* ------- about section structur ------- */
+
+/* overordnet container*/
+.about-section {
+    border-radius: 32px;
+    padding: 40px 0 85px 0;
+    min-height: 720px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-sizing: border-box;
+}
+
+/* struktur grid */
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+
+.about-symbol {
+    font-size: 32px;
+    font-weight: 900;
+    font-style: italic;
+}
+
+.about-content p {
+    font-size: 18px;
+    line-height: 1.15;
+    margin: 0 0 28px;
+}
+
+
+.cta {
+    display: inline-flex;
+    align-items: center;
+    text-decoration: none;
+    color: black;
+}
+
+.cta-text {
+    border: 1px solid black;
+    border-radius: 100px;
+    padding: 8px 24px;
+}
+
+
+
+/* cta knap */
+.cta-arrow {
+    border: 1px solid black;
+    border-radius: 50%;
+    width: 38px;
+    height: 38px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cta:hover .cta-arrow {
+    background-color: black;
+    color: rgb(255, 255, 255);
+}
+
+
+/* den nedeste sektion*/
+.about-bottom {
+    text-align: center;
+    padding-top: 120px;
+}
+
+.about-bottom h2 {
+    font-size: clamp(48px, 8vw, 100px);
+    font-weight: 300;
+    letter-spacing: -0.06em;
+    margin: 0;
+}
+
+.about-bottom strong {
+    font-weight: 900;
+    letter-spacing: -0.03em;
+}
+
+.about-bottom p {
+    font-size: 18px;
+    margin-top: 8px;
+}
+/* ------- about section structure end ------- */
+
+/* END --> ABOUT SECTION <-- END */
+/* END --> ABOUT SECTION <-- END */
+/* END --> ABOUT SECTION <-- END */
+
+
+
+
+/* START --> INTRO SECTION <-- START */
+/* START --> INTRO SECTION <-- START */
+/* START --> INTRO SECTION <-- START */
+
+/* Intro section om os tekst med billede som baggrund */
+
+.intro-section {
+    min-height: 560px;
+    background: url("../Billeder/Løbe ben og kaffe kop - svg.svg") no-repeat;
+    background-size: 710px;
+    background-position: 80% 100%;
+}
+
+.intro-section {
+    border-radius: 32px;
+    padding: 40px 0 85px 0;
+    min-height: 120px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-sizing: border-box;
+}
+
+.intro-section-title {
+    font-family: "Londrina Solid", sans-serif;
+    margin: 0 0 2px 0;
+}
+
+.intro-section-subtitle {
+    font-family: "Poppins", sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+    margin: 0 0 26px 0;
+}
+
+.intro-section-text {
+    max-width: 70%;
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+    font-weight: 300;
+}
+
+.intro-section-text b {
+    font-weight: 700;
+}
+
+/* Intro section om os tekst med billede som baggrund  - end */
+
+/* END --> INTRO SECTION <-- END */
+/* END --> INTRO SECTION <-- END */
+/* END --> INTRO SECTION <-- END */
+
+
+
+/* ------- infinity loop caraosel på om os siden ------- */
+
+
+/* Synligt område */
+.carousel {
+    width: 100%;
+    overflow: hidden;
+}
+
+/* Rækken, der bevæger sig */
+.carousel-track {
+    display: flex;
+    width: max-content;
+    animation: scroll 6s linear infinite;
+    padding: 40px 0;
+}
+
+/* Design af cards */
+.carousel-card {
+    width: 300px;
+    height: 210px;
+    flex-shrink: 0;
+    box-sizing: border-box;
+    border-radius: 24px;
+    font-size: 32px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.carousel-card-large {
+    height: 440px;
+}
+
+.carousel-card img {
+    max-width: 100%;
+}
+
+
+/* retning */
+.retning-venstre {
+    animation-direction: normal;
+}
+
+.retning-højre {
+    animation-direction: reverse;
+}
+
+/* Infinite loop animation */
+@keyframes scroll {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+/* Pause ved hover */
+.carousel:hover .carousel-track,
+.carousel:focus-within .carousel-track {
+    animation-play-state: paused;
+}
+
+/* Tilgængelighed */
+@media (prefers-reduced-motion: reduce) {
+    .carousel-track {
+        animation: none;
+    }
+
+    .carousel {
+        overflow-x: auto;
+    }
+}
+
+/* ------- END - infinity loop caraosel på om os siden ------- */
+
+
+
+
+/* ------- reuse-section STRUCTUR ------- */
+
+.reuse-section {
+    background-color: #fff;
+    padding: 40px 0 85px 0;
+    border-radius: 32px;
+    margin: -60px 0 0 0;
+}
+
+.value-accordion {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.value-accordion-item {
+    border-radius: 0px 40px 40px 0px;
+    padding: 15px 20px;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.value-accordion-item:last-child {
+    border-radius: 0px 40px 40px 40px;
+}
+
+.value-accordion-item:hover .value-accordion-item-text {
+    display: block;
+}
+
+.value-accordion-item-title {
+    display: flex;
+    flex: 0 0 auto;
+    flex-wrap: nowrap;
+    font-family: "Londrina Solid";
+    font-size: 44px;
+    padding-right: 20px;
+}
+
+.value-accordion-item-text {
+    flex: 0 1 auto;
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+    font-size: 1px;
+    line-height: 1;
+    padding-right: 25px;
+    display: none;
+}
+
+/* ------- END OF reuse-section STRUCTUR ------- */
+
+
+
+
+/* ------- reuse-gallery exampel section STRUCTUR ------- */
+
+
+.reuse-gallery-exampel-section {
+    background-color: #fff;
+    padding: 40px 0 85px 0;
+    ;
+    border-radius: 32px;
+    margin: -60px 0 0 0;
+}
+
+.reuse-gallery-exampel-section p {
+    font-family: "Londrina Solid";
+    font-size: 24px;
+}
+
+.bg-retro-brown {
+    background-color: #A2664E;
+}
+
+.bg-retro-yellow {
+    background-color: #FEF484;
+}
+
+.background-pink {
+    background-color: #FDC1EC;
+}
+
+.background-olivegreen {
+    background-color: #8FAD65;
+}
+
+.bg-light-blue {
+    background-color: #AED9F2;
+}
+
+
+.gallery {
+    display: flex;
+}
+
+.gallery-item {
+    overflow: hidden;
+    width: 540px;
+    height: 550px;
+    position: relative;
+    border-radius: 16px;
+    filter: grayscale(1);
+    border: 4px solid #fff;
+    transition: all 0.3s ease;
+}
+
+.gallery-item:hover {
+    flex-shrink: 0;
+    filter: grayscale(0);
+}
+
+.gallery-item-badge {
+    position: absolute;
+    width: 480px;
+    bottom: 42px;
+    left: 30px;
+    right: 30px;
+    border-radius: 24px;
+}
+
+.gallery-item-badge p {
+    margin: 0;
+    padding: 20px;
+}
+
+.img {
+    width: 100%;
+    object-fit: cover;
+    object-position: center center;
+}
+
+
+/* ------- END of reuse-gallery exampel section STRUCTUR ------- */
+
+
+
+
+
+
+.event-section-content {
+    border-radius: 32px;
+    padding: 0px 0 85px 0;
+    min-height: 120px;
+    margin: -85px 0 0 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-sizing: border-box;
+}
+
+
+.event-intro-section-title {
+    font-family: "Londrina Solid", sans-serif;
+    margin: 0 0 2px 0;
+}
+
+.event-intro-section-subtitle {
+    font-family: "Poppins", sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+    margin: 0 0 26px 0;
+}
+
+.event-intro-section-text {
+    max-width: 70%;
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+    font-weight: 300;
+}
+
+.event-intro-section-text b {
+    font-weight: 700;
+}
+
+.event-intro-img {
+    padding: 80px;
+}
+
+/* Intro section om os tekst med billede som baggrund  - end */
+/* Intro section om os tekst med billede som baggrund  - end */
+/* Intro section om os tekst med billede som baggrund  - end */
+
+
+
+/* -------------------------------------------------------------------------------------------------- */
+/* // END ABOUT PAGE // o_o //  END ABOUT PAGE // o_o // END  ABOUT PAGE // o_o // END ABOUT PAGE // */
+/* ------------------------------------------------------------------------------------------------- */
+
+
+
+
+/* ----------------------------------------------------------------------------- */
+/* // MENU PAGE // o_o //  MENU PAGE // o_o // MENU PAGE // o_o // MENU PAGE // */
+/* --------------------------------------------------------------------------- */
+
+
+/* START --> MENUPAGE - ABOUT SECTION <-- START */
+/* START --> MENUPAGE - ABOUT SECTION <-- START */
+/* START --> MENUPAGE - ABOUT SECTION <-- START */
+
+/* ------- about section structur ------- */
+
+/* intro billede med padding */
+.menu-intro-img {padding: 150px;} 
+
+
+/* END --> MENUPAGE - ABOUT SECTION <-- END */
+/* END --> MENUPAGE - ABOUT SECTION <-- END */
+/* END --> MENUPAGE - ABOUT SECTION <-- END */
+
+
+
+/* START --> MENUPAGE - 01 MENU KORT - DRINKS SECTION <-- START */
+/* START --> MENUPAGE - 01 MENU KORT - DRINKS SECTION <-- START */
+/* START --> MENUPAGE - 01 MENU KORT - DRINKS SECTION <-- START */
+
+
+/* Menu kort sektion */
+
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.align-right {
+    text-align: right;
+}
+
+.hidden {
+    display: none;
+}
+
+.display-block {
+    display: block;
+}
+
+.bg-neongreen {
+    background-color: #64F74E;
+}
+
+.bg-dark-orange {
+    background-color: #EC6929;
+}
+
+.background-olivegreen {
+    background-color: #ADC27F;
+}
+
+.background-beige {
+    background-color: #EBDAC6;
+}
+
+
+
+.foodmenu-card {
+    border-radius: 40px;
+    padding-bottom: 100px;
+}
+
+.foodmenu-card-active .foodmenu-list {
+    display: block;
+}
+
+.foodmenu-card-active .icon {
+    transform: rotate(45deg);
+}
+
+.foodmenu-top {
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+    font-size: 12px;
+    columns: 2;
+    padding-top: 25px;
+    padding-bottom: 25px;
+    padding-left: 25px;
+    padding-right: 25px;
+}
+
+.column-1 {
+    padding-right: 20px;
+}
+
+.icon {
+    padding: 0 10px 6px 0px;
+    transition: all 0.2s ease;
+}
+
+.foodmenu-list {
+    display: none;
+}
+
+.foodmenu-items {
+    font-family: "Anton", sans-serif;
+    font-weight: bold;
+    font-size: 44px;
+    font-style: normal;
+    text-transform: uppercase;
+    columns: 2;
+    border-top: 2px solid #000000;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 25px;
+    padding-right: 25px;
+
+}
+
+.foodmenu-items span {
+    display: block;
+}
+
+.foodmenu-items:last-child {
+    border-bottom: 2px solid #000000;
+}
+
+
+.menu-overskrift-img {
+    padding: 00px 200px 00px 600px;
+}
+
+
+/* END --> MENUPAGE - 01 MENU KORT - DRINKS SECTION <-- END */
+/* END --> MENUPAGE - 01 MENU KORT - DRINKS SECTION <-- END */
+/* END --> MENUPAGE - 01 MENU KORT - DRINKS SECTION <-- END */
+
+
+/* START --> MENUPAGE - 02 MENU KORT - COMBOS SECTION <-- START */
+/* START --> MENUPAGE - 02 MENU KORT - COMBOS SECTION <-- START */
+/* START --> MENUPAGE - 02 MENU KORT - COMBOS SECTION <-- START */
+
+
+/* styling combo menu card */
+
+.two-col {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+}
+
+.card {
+    position: relative;
+    background-color: #E46A36;
+    border-radius: 20px;
+}
+
+.card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 58px;
+    height: 58px;
+    background: #fff;
+    border-bottom-left-radius: 20px;
+}
+
+.card-icon {
+    position: absolute;
+    top: 0;
+    right: -4px;
+    width: 60px;
+}
+
+.card p {
+    color: #fff;
+    font-family: 'Anton', sans-serif;
+    text-transform: uppercase;
+    font-size: 52px;
+    margin-block-start: 0;
+    margin-block-end: 0;
+    line-height: 1;
+}
+
+
+/* combo menu card styling end */
+
+/* END --> MENUPAGE - 02 MENU KORT - COMBOS SECTION <-- END */
+/* END --> MENUPAGE - 02 MENU KORT - COMBOS SECTION <-- END */
+/* END --> MENUPAGE - 02 MENU KORT - COMBOS SECTION <-- END */
+
+
+
+
+/* --------------------------------------------------------------------------------------------- */
+/* // END MENU PAGE // o_o //  END MENU PAGE // o_o // END MENU PAGE // o_o // END MENU PAGE // */
+/* ------------------------------------------------------------------------------------------- */
+
+
+
+
+
+
+
+
+
+
+
+
+/* ----------------------------------------------------------------------------- */
+/* // SHOP PAGE // o_o //  SHOP PAGE // o_o // SHOP PAGE // o_o // SHOP PAGE // */
+/* --------------------------------------------------------------------------- */
+
+
+
+/* --------------------------------------------------------------------------------------------- */
+/* // END SHOP PAGE // o_o //  END SHOP PAGE // o_o // END SHOP PAGE // o_o // END SHOP PAGE // */
+/* ------------------------------------------------------------------------------------------- */
+
+
+
+
+
+
+
+
+/* --------------------------------------------------------------------------------- */
+/* // EVENT PAGE // o_o //  EVENT PAGE // o_o // EVENT PAGE // o_o // EVENT PAGE // */
+/* ------------------------------------------------------------------------------- */
+
+
+/* ------------------------------------------------------------------------------------------------ */
+/* // END END PAGE // o_o //  END EVENT PAGE // o_o // END EVENT PAGE // o_o // END EVENT PAGE // */
+/* ---------------------------------------------------------------------------------------------- */
+
+
+
+
+
+
+/* --------------------------------------------------------------------------------- */
+/* // BOOK PAGE // o_o //  BOOK PAGE // o_o // BOOK PAGE // o_o // BOOK PAGE // */
+/* ------------------------------------------------------------------------------- */
+
+    /* styling af ul liste generalt */
+    ul {
+        font-family: "Anton", sans-serif;
+        margin-block-start: 0;
+        margin-block-end: 0;
+        padding-inline-start: 0;
+        padding: 30px 0;
+    }
+
+    /* styling af ul liste items */
+    ul li {
+        list-style: none;
+        border-top: 2px solid #000000;
+        font-size: 45px;
+        color: #000000;
+        text-transform: uppercase;
+        padding: 6px 0;
+
+    }
+
+    /* styling af ul liste mellemrum mellem kl. og tekst */
+    ul li span {
+        padding: 0 20px 0 10px;
+    }
+
+    /* styling af ul liste baggrundsfarve i hver anden række */
+    ul li:nth-of-type(even) {
+        background-color: #AFF89E;
+    }
+
+    /* styling af ul's sidste border */
+    ul li:last-of-type {
+        border-bottom: 2px solid #000000;
+    }
+
+
+/* ------------------------------------------------------------------------------------------------ */
+/* // END BOOK PAGE // o_o //  END BOOK PAGE // o_o // END BOOK PAGE // o_o // END BOOK PAGE // */
+/* ---------------------------------------------------------------------------------------------- */
+
+
+
+
+
+
+
+
+/* styling for mobile */
+@media screen and (max-width: 530px) {
+    .foodmenu-top {
+        columns: 1;
+    }
+
+    .foodmenu-items {
+        font-size: 22px;
+    }
+
+    .icon {
+        max-width: 70px;
+    }
+
+    .svg-headline {
+        max-width: 60%;
+    }
+}
+
+/* styling for tablet */
+@media screen and (max-width: 730px) and (min-width: 531px) {
+    .foodmenu-top {
+        columns: 1;
+    }
+
+    .foodmenu-items {
+        font-size: 28px;
+    }
+
+    .icon {
+        max-width: 80px;
+    }
+
+    .svg-headline {
+        max-width: 60%;
+    }
+}
+
+@media screen and (max-width: 930px) and (min-width: 731px) {
+    .foodmenu-top {
+        columns: 2;
+    }
+
+    .foodmenu-items {
+        font-size: 38px;
+    }
+
+    .icon {
+        max-width: 80px;
+    }
+
+    .svg-headline {
+        max-width: 60%;
+    }
+}
+
+
+
+
+/* styling for mobile */
+@media screen and (max-width: 600px) {
+
+    /* Mobile navigation styling */
+    .topnav a {
+        display: none;
+    }
+
+    /* burger-menu icon vises fordi vi er på mobil */
+    .topnav .icon {
+        display: block;
+        font-size: 1em;
+    }
+
+    .responsive {
+        position: relative;
+        padding: 40px 0;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .responsive .icon {
+        position: absolute;
+        right: 0;
+        top: 0;
+    }
+
+    .responsive a {
+        display: block;
+        font-size: 1.2em;
+    }
+
+    /* mobile navigation styling - end */
+
+    .logo {
+        z-index: 1;
+    }
+}

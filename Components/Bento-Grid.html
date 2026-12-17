@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bento Grid</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Anton&family=Londrina+Outline&family=Londrina+Solid:wght@100;300;400;900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+
+</head>
+
+
+<style>
+    :root {
+        --bg-olive: #fff;
+        --card-green: #58e84c;
+        --card-orange: #f46a25;
+        --card-sage: #b3c485;
+        --text-dark: #111111;
+        --gap: 1.25rem;
+        --radius: 1.5rem;
+    }
+
+    .bento-section {
+        background-color: var(--bg-olive);
+        padding: 2rem;
+        font-family: sans-serif;
+        color: var(--text-dark);
+    }
+
+    /* Header & bil-placering */
+    .bento-header {
+        position: relative;
+        margin-bottom: 1.5rem;
+        max-width: 45ch;
+    }
+
+    .car-illustration {
+        position: absolute;
+        right: 0;
+        top: -4.15rem;
+        width: 240px;
+        pointer-events: none;
+        z-index: 2;
+    }
+
+    
+    /* Selve Grid-opsætningen */
+    .bento-grid {
+        display: grid;
+        gap: var(--gap);
+        /* 3 kolonner: venstre (1fr), midt (1.15fr), højre (1.35fr) */
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr) minmax(0, 1.35fr);
+        /* 2 rækker med fleksibel højde */
+        grid-template-rows: repeat(2, minmax(220px, 1fr));
+        grid-template-areas:
+            "om-os  shop  book"
+            "menu   shop  events";
+    }
+
+    /* Tildeling af områder */
+    .card--om-os {
+        grid-area: om-os;
+        background-color: var(--card-green);
+    }
+
+    .card--shop {
+        grid-area: shop;
+        background-color: var(--card-sage);
+    }
+
+    .card--book {
+        grid-area: book;
+        background-color: var(--card-orange);
+    }
+
+    .card--menu {
+        grid-area: menu;
+        background-color: var(--card-orange);
+    }
+
+    .card--events {
+        grid-area: events;
+        background-color: var(--card-green);
+    }
+
+    /* Generel styling af kort */
+    .card {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        padding: 1.75rem;
+        border-radius: var(--radius);
+        text-decoration: none;
+        color: inherit;
+        font-weight: 900;
+        font-size: clamp(1.75rem, 3vw, 2.75rem);
+        line-height: 1;
+        transition: transform 0.2s ease;
+    }
+
+    .card:hover {
+        transform: translateY(-4px);
+    }
+
+    /* Det særlige "indhak" i bunden af kortene med pil */
+    .arrow {
+        position: absolute;
+        bottom: 0;
+        right: 0;
+        background-color: var(--bg-olive);
+        padding: 0.75rem 1rem;
+        border-top-left-radius: 1rem;
+        font-size: 1.5rem;
+    }
+
+</style>
+
+
+<body>
+
+    <section class="bento-section">
+
+        <header class="bento-header">
+    <h2>Lær os bedre at kende</h2>
+    <p>Prøv vores menu, køb vores genanvende produkter, book os på hjul eller deltag i hverdagsritualer</p>
+  </header>
+
+        <div class="bento-grid">
+            <a href="/om-os" class="card card--om-os">
+                <img src="../Billeder/Om os overskrift svg.svg" alt="om os overskrift grafik">
+
+                <span class="arrow">→</span>
+            </a>
+
+            <a href="/shop" class="card card--shop">
+                <img src="../Billeder/Shop overskrift svg.svg" alt="shop overskrift grafik">
+
+                <img width="130%" src="../Billeder/gel grafikker svg.svg" alt="sports kaffe gel illustration">
+            </a>
+
+            <a href="/book" class="card card--book">
+                <img class="car-illustration" src="../Billeder/bil grafik svg.svg" alt="grafik af en bil">
+
+                <img src="../Billeder/Book os på hjul overskrift svg.svg" alt="Book os på hjul overskrift grafik">
+            </a>
+
+            <a href="/menu" class="card card--menu">
+                <img src="../Billeder/MENU overskrift.svg" alt="Menu overskrift grafik">
+                <span class="arrow">→</span>
+            </a>
+
+            <a href="/events" class="card card--events">
+                <img src="../Billeder/Events overskrift svg.svg" alt="Event overskrift grafik">
+                <span class="arrow">→</span>
+            </a>
+        </div>
+    </section>
+
+
+</body>
+
+</html>
