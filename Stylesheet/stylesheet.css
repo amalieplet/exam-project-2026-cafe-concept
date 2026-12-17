@@ -52,6 +52,9 @@ p {
     font-weight: 200;
     font-style: normal;
 }
+.img-100 {
+    max-width: 100%;
+}
 
 /* farver */
 /* bruger forkortelser for at mindske teskt f.eks.: 
@@ -276,9 +279,6 @@ txt = tekst
     border-radius: 100px;
     padding: 8px 24px;
 }
-
-
-
 /* cta knap */
 .cta-arrow {
     border: 1px solid black;
@@ -294,6 +294,12 @@ txt = tekst
 .cta:hover .cta-arrow {
     background-color: black;
     color: rgb(255, 255, 255);
+}
+
+
+.cta-section a {
+    text-decoration: none;
+    color: #000;
 }
 
 
@@ -395,7 +401,7 @@ txt = tekst
 .carousel-track {
     display: flex;
     width: max-content;
-    animation: scroll 6s linear infinite;
+    animation: scroll 40s linear infinite;
     padding: 40px 0;
 }
 
@@ -784,11 +790,6 @@ ul {
 }
 
 
-.menu-overskrift-img {
-    padding: 00px 200px 00px 600px;
-}
-
-
 /* END --> MENUPAGE - 01 MENU KORT - DRINKS SECTION <-- END */
 /* END --> MENUPAGE - 01 MENU KORT - DRINKS SECTION <-- END */
 /* END --> MENUPAGE - 01 MENU KORT - DRINKS SECTION <-- END */
@@ -806,11 +807,22 @@ ul {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 10px;
 }
+.three-col {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+}
+.four-col {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 10px;
+}
 
 .card {
     position: relative;
     background-color: #E46A36;
     border-radius: 20px;
+    padding: 15px 25px;
 }
 
 .card::before {
@@ -820,25 +832,37 @@ ul {
     right: 0;
     width: 58px;
     height: 58px;
-    background: #fff;
+    background: #F3AD7A;
     border-bottom-left-radius: 20px;
+}
+
+.card-shop::before {
+    background: #ADC27F;
 }
 
 .card-icon {
     position: absolute;
-    top: 0;
-    right: -4px;
-    width: 60px;
+    top: 14px;
+    right: 0;
+    width: 52px;
 }
 
-.card p {
+.card-headline {
     color: #fff;
     font-family: 'Anton', sans-serif;
     text-transform: uppercase;
-    font-size: 52px;
+    font-size: 32px;
     margin-block-start: 0;
     margin-block-end: 0;
     line-height: 1;
+}
+.card-text {
+    color: #fff;
+    font-family: "Poppins", sans-serif;
+    font-size: 20px;
+    margin-block-start: 0;
+    margin-block-end: 0;
+    padding: 40px 20px 20px 0;
 }
 
 
@@ -881,28 +905,12 @@ ul {
 
 
 
-
-
 /* --------------------------------------------------------------------------------- */
-/* // EVENT PAGE // o_o //  EVENT PAGE // o_o // EVENT PAGE // o_o // EVENT PAGE // */
-/* ------------------------------------------------------------------------------- */
-
-
-/* ------------------------------------------------------------------------------------------------ */
-/* // END END PAGE // o_o //  END EVENT PAGE // o_o // END EVENT PAGE // o_o // END EVENT PAGE // */
-/* ---------------------------------------------------------------------------------------------- */
-
-
-
-
-
-
-/* --------------------------------------------------------------------------------- */
-/* // BOOK PAGE // o_o //  BOOK PAGE // o_o // BOOK PAGE // o_o // BOOK PAGE // */
+/* // EVENTS PAGE // o_o //  EVENTS PAGE // o_o // EVENTS PAGE // o_o // EVENTS PAGE // */
 /* ------------------------------------------------------------------------------- */
 
     /* styling af ul liste generalt */
-    ul {
+    .event-program {
         font-family: "Anton", sans-serif;
         margin-block-start: 0;
         margin-block-end: 0;
@@ -911,7 +919,7 @@ ul {
     }
 
     /* styling af ul liste items */
-    ul li {
+    .event-program li {
         list-style: none;
         border-top: 2px solid #000000;
         font-size: 45px;
@@ -922,23 +930,23 @@ ul {
     }
 
     /* styling af ul liste mellemrum mellem kl. og tekst */
-    ul li span {
+    .event-program li span {
         padding: 0 20px 0 10px;
     }
 
     /* styling af ul liste baggrundsfarve i hver anden række */
-    ul li:nth-of-type(even) {
+    .event-program li:nth-of-type(even) {
         background-color: #AFF89E;
     }
 
     /* styling af ul's sidste border */
-    ul li:last-of-type {
+    .event-program li:last-of-type {
         border-bottom: 2px solid #000000;
     }
 
 
 /* ------------------------------------------------------------------------------------------------ */
-/* // END BOOK PAGE // o_o //  END BOOK PAGE // o_o // END BOOK PAGE // o_o // END BOOK PAGE // */
+/* // END EVENTS PAGE // o_o //  END EVENTS PAGE // o_o // END EVENTS PAGE // o_o // END EVENTS PAGE // */
 /* ---------------------------------------------------------------------------------------------- */
 
 
