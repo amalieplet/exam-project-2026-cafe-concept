@@ -196,13 +196,14 @@ txt = tekst
     display: none;
 }
 
-.logo {
+.logo-svg {
     position: absolute;
     top: 0;
     left: 0;
     color: whitesmoke;
     padding: 15px;
     font-weight: bold;
+    max-height: 35px;
 }
 
 /* navigation styling - end */
